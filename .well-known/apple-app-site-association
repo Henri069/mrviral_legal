@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9H86YCWA6P.de.thirtythreestudios.mrviral"],
+        "components": [
+          { "/": "/tiktok", "comment": "Return from the TikTok app after linking an account" },
+          { "/": "/tiktok/" }
+        ]
+      }
+    ]
+  }
+}
